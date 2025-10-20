@@ -1,0 +1,62 @@
+# Nmap 7.95 scan initiated Mon Oct 20 15:15:20 2025 as: /usr/lib/nmap/nmap --privileged -T4 -A -oN nmap_kali_scann.txt 10.148.113.0/24
+Nmap scan report for 10.148.113.227
+Host is up (0.012s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+53/tcp open  domain  dnsmasq 2.51
+| dns-nsid: 
+|_  bind.version: dnsmasq-2.51
+MAC Address: 86:4B:35:19:55:F7 (Unknown)
+Device type: phone
+Running: Linux 4.X, Google Android 10.X|11.X|12.X
+OS CPE: cpe:/o:linux:linux_kernel:4 cpe:/o:google:android:10 cpe:/o:google:android:11 cpe:/o:google:android:12
+OS details: Android 10 - 12 (Linux 4.14 - 4.19)
+Network Distance: 1 hop
+
+TRACEROUTE
+HOP RTT      ADDRESS
+1   12.30 ms 10.148.113.227
+
+Nmap scan report for 10.148.113.247
+Host is up (0.00083s latency).
+Not shown: 994 closed tcp ports (reset)
+PORT     STATE SERVICE         VERSION
+135/tcp  open  msrpc           Microsoft Windows RPC
+139/tcp  open  netbios-ssn     Microsoft Windows netbios-ssn
+445/tcp  open  microsoft-ds?
+902/tcp  open  ssl/vmware-auth VMware Authentication Daemon 1.10 (Uses VNC, SOAP)
+912/tcp  open  vmware-auth     VMware Authentication Daemon 1.0 (Uses VNC, SOAP)
+5357/tcp open  http            Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+|_http-server-header: Microsoft-HTTPAPI/2.0
+|_http-title: Service Unavailable
+MAC Address: 50:C2:E8:9B:2D:35 (Cloud Network Technology Singapore PTE.)
+Device type: general purpose
+Running: Microsoft Windows 10|11
+OS CPE: cpe:/o:microsoft:windows_10 cpe:/o:microsoft:windows_11
+OS details: Microsoft Windows 10 1703 or Windows 11 21H2
+Network Distance: 1 hop
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Host script results:
+| smb2-security-mode: 
+|   3:1:1: 
+|_    Message signing enabled but not required
+| smb2-time: 
+|   date: 2025-10-20T09:45:38
+|_  start_date: N/A
+|_nbstat: NetBIOS name: CLOUD, NetBIOS user: <unknown>, NetBIOS MAC: 50:c2:e8:9b:2d:35 (Cloud Network Technology Singapore PTE.)
+|_clock-skew: -2s
+
+TRACEROUTE
+HOP RTT     ADDRESS
+1   0.83 ms 10.148.113.247
+
+Nmap scan report for 10.148.113.124
+Host is up (0.000086s latency).
+All 1000 scanned ports on 10.148.113.124 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+Too many fingerprints match this host to give specific OS details
+Network Distance: 0 hops
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Oct 20 15:15:52 2025 -- 256 IP addresses (3 hosts up) scanned in 32.50 seconds

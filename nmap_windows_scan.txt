@@ -1,0 +1,1103 @@
+# Nmap 7.98 scan initiated Mon Oct 20 11:23:51 2025 as: nmap -T4 -A -oN nmap_windows_scan.txt 10.148.11.0/24
+Warning: 10.148.11.16 giving up on port because retransmission cap hit (6).
+Nmap scan report for 10.148.11.0
+Host is up (0.12s latency).
+All 1000 scanned ports on 10.148.11.0 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+1   316.00 ms 10.148.113.227
+2   ...
+3   51.00 ms  255.0.0.1
+4   240.00 ms 255.0.0.2
+5   ...
+6   132.00 ms 255.0.0.4
+7   371.00 ms 10.148.11.0
+
+Nmap scan report for 10.148.11.1
+Host is up (0.082s latency).
+All 1000 scanned ports on 10.148.11.1 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   111.00 ms 10.148.11.1
+
+Nmap scan report for 10.148.11.2
+Host is up (0.092s latency).
+All 1000 scanned ports on 10.148.11.2 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   110.00 ms 10.148.11.2
+
+Nmap scan report for 10.148.11.3
+Host is up (0.12s latency).
+All 1000 scanned ports on 10.148.11.3 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   365.00 ms 10.148.11.3
+
+Nmap scan report for 10.148.11.4
+Host is up (0.12s latency).
+All 1000 scanned ports on 10.148.11.4 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   365.00 ms 10.148.11.4
+
+Nmap scan report for 10.148.11.5
+Host is up (0.12s latency).
+All 1000 scanned ports on 10.148.11.5 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   364.00 ms 10.148.11.5
+
+Nmap scan report for 10.148.11.6
+Host is up (0.12s latency).
+All 1000 scanned ports on 10.148.11.6 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   363.00 ms 10.148.11.6
+
+Nmap scan report for 10.148.11.7
+Host is up (0.11s latency).
+All 1000 scanned ports on 10.148.11.7 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   363.00 ms 10.148.11.7
+
+Nmap scan report for 10.148.11.8
+Host is up (0.11s latency).
+All 1000 scanned ports on 10.148.11.8 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   362.00 ms 10.148.11.8
+
+Nmap scan report for 10.148.11.9
+Host is up (0.11s latency).
+All 1000 scanned ports on 10.148.11.9 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   361.00 ms 10.148.11.9
+
+Nmap scan report for 10.148.11.10
+Host is up (0.10s latency).
+All 1000 scanned ports on 10.148.11.10 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   237.00 ms 10.148.11.10
+
+Nmap scan report for 10.148.11.11
+Host is up (0.10s latency).
+All 1000 scanned ports on 10.148.11.11 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   236.00 ms 10.148.11.11
+
+Nmap scan report for 10.148.11.12
+Host is up (0.12s latency).
+All 1000 scanned ports on 10.148.11.12 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   378.00 ms 10.148.11.12
+
+Nmap scan report for 10.148.11.13
+Host is up (0.12s latency).
+All 1000 scanned ports on 10.148.11.13 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   377.00 ms 10.148.11.13
+
+Nmap scan report for 10.148.11.14
+Host is up (0.12s latency).
+All 1000 scanned ports on 10.148.11.14 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   376.00 ms 10.148.11.14
+
+Nmap scan report for 10.148.11.15
+Host is up (0.12s latency).
+All 1000 scanned ports on 10.148.11.15 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   374.00 ms 10.148.11.15
+
+Nmap scan report for 10.148.11.16
+Host is up (0.18s latency).
+Not shown: 990 closed tcp ports (reset)
+PORT      STATE    SERVICE       VERSION
+25/tcp    filtered smtp
+135/tcp   filtered msrpc
+139/tcp   filtered netbios-ssn
+445/tcp   filtered microsoft-ds
+1027/tcp  filtered IIS
+1152/tcp  filtered winpoplanmess
+2041/tcp  filtered interbase
+9485/tcp  filtered unknown
+49154/tcp filtered unknown
+64623/tcp filtered unknown
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Aggressive OS guesses: Peplink Balance 380 router (89%), Linux 2.6.18 (88%), Linux 2.6.20 (88%), Linux 2.6.22 (88%), Linux 2.6.27 (88%), FreeBSD 13.0-RELEASE (87%), Netgear DG834GB wireless broadband router (87%), Buffalo TeraStation Pro II NAS device (86%), Linux 2.4.35 (86%), Linux 2.6.28 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 11 hops
+
+TRACEROUTE (using port 1723/tcp)
+HOP RTT       ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   ... 10
+11  621.00 ms 10.148.11.16
+
+Nmap scan report for 10.148.11.17
+Host is up (0.12s latency).
+All 1000 scanned ports on 10.148.11.17 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   369.00 ms 10.148.11.17
+
+Nmap scan report for 10.148.11.18
+Host is up (0.12s latency).
+All 1000 scanned ports on 10.148.11.18 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   368.00 ms 10.148.11.18
+
+Nmap scan report for 10.148.11.19
+Host is up (0.12s latency).
+All 1000 scanned ports on 10.148.11.19 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   369.00 ms 10.148.11.19
+
+Nmap scan report for 10.148.11.20
+Host is up (0.097s latency).
+All 1000 scanned ports on 10.148.11.20 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   371.00 ms 10.148.11.20
+
+Nmap scan report for 10.148.11.21
+Host is up (0.062s latency).
+All 1000 scanned ports on 10.148.11.21 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   59.00 ms 10.148.11.21
+
+Nmap scan report for 10.148.11.22
+Host is up (0.056s latency).
+All 1000 scanned ports on 10.148.11.22 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   57.00 ms 10.148.11.22
+
+Nmap scan report for 10.148.11.23
+Host is up (0.063s latency).
+All 1000 scanned ports on 10.148.11.23 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   57.00 ms 10.148.11.23
+
+Nmap scan report for 10.148.11.24
+Host is up (0.061s latency).
+All 1000 scanned ports on 10.148.11.24 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   57.00 ms 10.148.11.24
+
+Nmap scan report for 10.148.11.25
+Host is up (0.060s latency).
+All 1000 scanned ports on 10.148.11.25 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   58.00 ms 10.148.11.25
+
+Nmap scan report for 10.148.11.26
+Host is up (0.071s latency).
+All 1000 scanned ports on 10.148.11.26 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   55.00 ms 10.148.11.26
+
+Nmap scan report for 10.148.11.27
+Host is up (0.069s latency).
+All 1000 scanned ports on 10.148.11.27 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   52.00 ms 10.148.11.27
+
+Nmap scan report for 10.148.11.28
+Host is up (0.060s latency).
+All 1000 scanned ports on 10.148.11.28 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   52.00 ms 10.148.11.28
+
+Nmap scan report for 10.148.11.29
+Host is up (0.048s latency).
+All 1000 scanned ports on 10.148.11.29 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   37.00 ms 10.148.11.29
+
+Nmap scan report for 10.148.11.30
+Host is up (0.055s latency).
+All 1000 scanned ports on 10.148.11.30 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   36.00 ms 10.148.11.30
+
+Nmap scan report for 10.148.11.31
+Host is up (0.085s latency).
+All 1000 scanned ports on 10.148.11.31 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   354.00 ms 10.148.11.31
+
+Nmap scan report for 10.148.11.32
+Host is up (0.082s latency).
+All 1000 scanned ports on 10.148.11.32 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   350.00 ms 10.148.11.32
+
+Nmap scan report for 10.148.11.33
+Host is up (0.046s latency).
+All 1000 scanned ports on 10.148.11.33 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   48.00 ms 10.148.11.33
+
+Nmap scan report for 10.148.11.34
+Host is up (0.048s latency).
+All 1000 scanned ports on 10.148.11.34 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   47.00 ms 10.148.11.34
+
+Nmap scan report for 10.148.11.35
+Host is up (0.049s latency).
+All 1000 scanned ports on 10.148.11.35 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   47.00 ms 10.148.11.35
+
+Nmap scan report for 10.148.11.36
+Host is up (0.048s latency).
+All 1000 scanned ports on 10.148.11.36 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   46.00 ms 10.148.11.36
+
+Nmap scan report for 10.148.11.37
+Host is up (0.055s latency).
+All 1000 scanned ports on 10.148.11.37 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   42.00 ms 10.148.11.37
+
+Nmap scan report for 10.148.11.38
+Host is up (0.063s latency).
+All 1000 scanned ports on 10.148.11.38 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   42.00 ms 10.148.11.38
+
+Nmap scan report for 10.148.11.39
+Host is up (0.065s latency).
+All 1000 scanned ports on 10.148.11.39 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   45.00 ms 10.148.11.39
+
+Nmap scan report for 10.148.11.40
+Host is up (0.047s latency).
+All 1000 scanned ports on 10.148.11.40 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   46.00 ms 10.148.11.40
+
+Nmap scan report for 10.148.11.41
+Host is up (0.070s latency).
+All 1000 scanned ports on 10.148.11.41 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   254.00 ms 10.148.11.41
+
+Nmap scan report for 10.148.11.42
+Host is up (0.072s latency).
+All 1000 scanned ports on 10.148.11.42 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   252.00 ms 10.148.11.42
+
+Nmap scan report for 10.148.11.43
+Host is up (0.047s latency).
+All 1000 scanned ports on 10.148.11.43 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   64.00 ms 10.148.11.43
+
+Nmap scan report for 10.148.11.44
+Host is up (0.048s latency).
+All 1000 scanned ports on 10.148.11.44 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   64.00 ms 10.148.11.44
+
+Nmap scan report for 10.148.11.45
+Host is up (0.053s latency).
+All 1000 scanned ports on 10.148.11.45 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   63.00 ms 10.148.11.45
+
+Nmap scan report for 10.148.11.46
+Host is up (0.044s latency).
+All 1000 scanned ports on 10.148.11.46 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   40.00 ms 10.148.11.46
+
+Nmap scan report for 10.148.11.47
+Host is up (0.045s latency).
+All 1000 scanned ports on 10.148.11.47 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   41.00 ms 10.148.11.47
+
+Nmap scan report for 10.148.11.48
+Host is up (0.044s latency).
+All 1000 scanned ports on 10.148.11.48 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   40.00 ms 10.148.11.48
+
+Nmap scan report for 10.148.11.49
+Host is up (0.052s latency).
+All 1000 scanned ports on 10.148.11.49 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   48.00 ms 10.148.11.49
+
+Nmap scan report for 10.148.11.50
+Host is up (0.048s latency).
+All 1000 scanned ports on 10.148.11.50 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   29.00 ms 10.148.11.50
+
+Nmap scan report for 10.148.11.51
+Host is up (0.050s latency).
+All 1000 scanned ports on 10.148.11.51 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   42.00 ms 10.148.11.51
+
+Nmap scan report for 10.148.11.52
+Host is up (0.050s latency).
+All 1000 scanned ports on 10.148.11.52 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   43.00 ms 10.148.11.52
+
+Nmap scan report for 10.148.11.53
+Host is up (0.044s latency).
+All 1000 scanned ports on 10.148.11.53 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   54.00 ms 10.148.11.53
+
+Nmap scan report for 10.148.11.54
+Host is up (0.052s latency).
+All 1000 scanned ports on 10.148.11.54 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   54.00 ms 10.148.11.54
+
+Nmap scan report for 10.148.11.55
+Host is up (0.048s latency).
+All 1000 scanned ports on 10.148.11.55 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   53.00 ms 10.148.11.55
+
+Nmap scan report for 10.148.11.56
+Host is up (0.043s latency).
+All 1000 scanned ports on 10.148.11.56 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   41.00 ms 10.148.11.56
+
+Nmap scan report for 10.148.11.57
+Host is up (0.046s latency).
+All 1000 scanned ports on 10.148.11.57 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   45.00 ms 10.148.11.57
+
+Nmap scan report for 10.148.11.58
+Host is up (0.047s latency).
+All 1000 scanned ports on 10.148.11.58 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT      ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   48.00 ms 10.148.11.58
+
+Nmap scan report for 10.148.11.59
+Host is up (0.058s latency).
+All 1000 scanned ports on 10.148.11.59 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   136.00 ms 10.148.11.59
+
+Nmap scan report for 10.148.11.60
+Host is up (0.063s latency).
+All 1000 scanned ports on 10.148.11.60 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   122.00 ms 10.148.11.60
+
+Nmap scan report for 10.148.11.61
+Host is up (0.062s latency).
+All 1000 scanned ports on 10.148.11.61 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   118.00 ms 10.148.11.61
+
+Nmap scan report for 10.148.11.62
+Host is up (0.064s latency).
+All 1000 scanned ports on 10.148.11.62 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   104.00 ms 10.148.11.62
+
+Nmap scan report for 10.148.11.63
+Host is up (0.076s latency).
+All 1000 scanned ports on 10.148.11.63 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: power-device|firewall|WAP|router|general purpose|specialized
+Running (JUST GUESSING): APC embedded (94%), Cisco ASA 9.X (94%), Cisco embedded (94%), Synology embedded (94%), Microsoft Windows 2000|2003 (93%), ETH Zurich Bluebottle (87%), Tibbo embedded (86%)
+OS CPE: cpe:/o:cisco:asa:9.2 cpe:/h:synology:rt1900ac cpe:/o:microsoft:windows_2000::sp4 cpe:/o:microsoft:windows_server_2003::sp2 cpe:/o:ethzurich:bluebottle
+Aggressive OS guesses: APC Network Management Card 3 (94%), Cisco Adaptive Security Appliance (ASA 9.2) (94%), Cisco Aironet 3800-series WAP (94%), Synology RT1900ac router (94%), Microsoft Windows 2000 SP4 (93%), Microsoft Windows Server 2003 SP2 (93%), Bluebottle OS (87%), Tibbo DS10xx serial controller, V3.34 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 7 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+-   Hops 1-6 are the same as for 10.148.11.0
+7   104.00 ms 10.148.11.63
+
